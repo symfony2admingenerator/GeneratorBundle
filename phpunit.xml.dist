@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit backupGlobals="false"
-  backupStaticAttributes="false"
+  backupStaticProperties="false"
   colors="true"
-  convertErrorsToExceptions="true"
-  convertNoticesToExceptions="true"
-  convertWarningsToExceptions="true"
+  failOnNotice="true"
+  failOnWarning="true"
   processIsolation="false"
   stopOnFailure="false"
-  bootstrap="./Tests/bootstrap.php">
+  bootstrap="./Tests/bootstrap.php"
+  cacheDirectory=".phpunit.cache">
   <php>
     <!-- <server name="SYMFONY" value="/path/to/symfony" /> -->
   </php>
